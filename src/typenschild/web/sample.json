@@ -1,0 +1,295 @@
+[
+ {
+  "event": "document",
+  "name": "sample.pdf",
+  "sha256": "ca947f1bec2afec19b81401b423cb9a32283c81508eefaaf766f4e0a6520e986",
+  "pages": [
+   [
+    595.2756,
+    841.8898
+   ]
+  ],
+  "total_pages": 1,
+  "lines": 31,
+  "hidden_chars": 0,
+  "orders": []
+ },
+ {
+  "event": "done",
+  "values": [
+   {
+    "id": "manufacturer",
+    "raw": "Musterwerk Sensorik (invented)",
+    "value": "Musterwerk Sensorik (invented)",
+    "status": "found",
+    "reason": null,
+    "page": 1,
+    "box": [
+     99.6,
+     795.5,
+     212.0,
+     803.5
+    ],
+    "line": "Manufacturer: Musterwerk Sensorik (invented) | Sample data for Typenschild"
+   },
+   {
+    "id": "type_code",
+    "raw": "MS12-4PO-60",
+    "value": "MS12-4PO-60",
+    "status": "found",
+    "reason": null,
+    "page": 1,
+    "box": [
+     290.0,
+     202.5,
+     350.7,
+     212.0
+    ],
+    "line": "Type code | MS12-4PO-60"
+   },
+   {
+    "id": "article_number",
+    "raw": "990412",
+    "value": "990412",
+    "status": "found",
+    "reason": null,
+    "page": 1,
+    "box": [
+     290.0,
+     218.5,
+     321.7,
+     228.0
+    ],
+    "line": "Order code | 990412"
+   },
+   {
+    "id": "sensing_distance",
+    "raw": "4 mm",
+    "value": 4.0,
+    "status": "found",
+    "reason": null,
+    "page": 1,
+    "box": [
+     290.0,
+     234.5,
+     313.8,
+     244.0
+    ],
+    "line": "Rated operating distance Sn | 4 mm"
+   },
+   {
+    "id": "mounting",
+    "raw": "flush",
+    "value": "flush",
+    "status": "found",
+    "reason": null,
+    "page": 1,
+    "box": [
+     290.0,
+     266.5,
+     310.1,
+     276.0
+    ],
+    "line": "Installation | flush"
+   },
+   {
+    "id": "switching_frequency",
+    "raw": "5 kHz",
+    "value": 5000.0,
+    "status": "check",
+    "reason": "conflict",
+    "page": 1,
+    "box": [
+     161.5,
+     129.3,
+     189.6,
+     140.3
+    ],
+    "line": "Switching frequency 5 kHz"
+   },
+   {
+    "id": "supply_voltage",
+    "raw": "10 ... 30 V DC",
+    "value": [
+     10.0,
+     30.0
+    ],
+    "status": "found",
+    "reason": null,
+    "page": 1,
+    "box": [
+     290.0,
+     306.5,
+     349.7,
+     316.0
+    ],
+    "line": "Supply voltage UB | 10 ... 30 V DC"
+   },
+   {
+    "id": "output_type",
+    "raw": "PNP",
+    "value": "PNP",
+    "status": "found",
+    "reason": null,
+    "page": 1,
+    "box": [
+     290.0,
+     322.5,
+     309.5,
+     332.0
+    ],
+    "line": "Switching output | PNP"
+   },
+   {
+    "id": "switching_function",
+    "raw": "Normally open (NO)",
+    "value": "NO",
+    "status": "found",
+    "reason": null,
+    "page": 1,
+    "box": [
+     290.0,
+     338.5,
+     374.5,
+     348.0
+    ],
+    "line": "Switching function | Normally open (NO)"
+   },
+   {
+    "id": "load_current",
+    "raw": "max. 200 mA",
+    "value": 200.0,
+    "status": "found",
+    "reason": null,
+    "page": 1,
+    "box": [
+     290.0,
+     354.5,
+     346.0,
+     364.0
+    ],
+    "line": "Output current | max. 200 mA"
+   },
+   {
+    "id": "no_load_current",
+    "raw": "max. 12 mA",
+    "value": 12.0,
+    "status": "found",
+    "reason": null,
+    "page": 1,
+    "box": [
+     290.0,
+     370.5,
+     340.7,
+     380.0
+    ],
+    "line": "No-load supply current | max. 12 mA"
+   },
+   {
+    "id": "voltage_drop",
+    "raw": null,
+    "value": null,
+    "status": "missing",
+    "reason": null,
+    "page": null,
+    "box": null,
+    "line": null
+   },
+   {
+    "id": "thread",
+    "raw": "M12 x 1",
+    "value": "M12x1",
+    "status": "found",
+    "reason": null,
+    "page": 1,
+    "box": [
+     290.0,
+     458.5,
+     323.8,
+     468.0
+    ],
+    "line": "Thread size | M12 x 1"
+   },
+   {
+    "id": "housing_length",
+    "raw": "60 mm",
+    "value": 60.0,
+    "status": "found",
+    "reason": null,
+    "page": 1,
+    "box": [
+     290.0,
+     474.5,
+     319.0,
+     484.0
+    ],
+    "line": "Housing length | 60 mm"
+   },
+   {
+    "id": "housing_material",
+    "raw": "Brass, nickel-plated",
+    "value": "Brass, nickel-plated",
+    "status": "found",
+    "reason": null,
+    "page": 1,
+    "box": [
+     290.0,
+     506.5,
+     372.9,
+     516.0
+    ],
+    "line": "Housing material | Brass, nickel-plated"
+   },
+   {
+    "id": "connection",
+    "raw": "Connector M12 x 1, 4-pin",
+    "value": "Connector M12 x 1, 4-pin",
+    "status": "found",
+    "reason": null,
+    "page": 1,
+    "box": [
+     290.0,
+     538.5,
+     396.7,
+     548.0
+    ],
+    "line": "Connection | Connector M12 x 1, 4-pin"
+   },
+   {
+    "id": "ambient_temperature",
+    "raw": "-25 ... 70 °C",
+    "value": [
+     -25.0,
+     70.0
+    ],
+    "status": "found",
+    "reason": null,
+    "page": 1,
+    "box": [
+     290.0,
+     578.5,
+     340.8,
+     588.0
+    ],
+    "line": "Ambient temperature | -25 ... 70 °C"
+   },
+   {
+    "id": "protection",
+    "raw": "IP67",
+    "value": "IP67",
+    "status": "found",
+    "reason": null,
+    "page": 1,
+    "box": [
+     290.0,
+     594.5,
+     309.5,
+     604.0
+    ],
+    "line": "Degree of protection | IP67"
+   }
+  ],
+  "model": null,
+  "cut": false
+ }
+]
