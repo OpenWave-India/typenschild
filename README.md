@@ -61,6 +61,7 @@ Please read these numbers with care:
 - One person wrote the expected values. **Nobody has checked them a second time yet.**
 - 5 of the 20 sheets were used while building. The column "New sheets" counts only the other 15.
 - The first full run of the model gave only 51.6%, because it gave up on 11 sheets and answered "nothing" for every value. We then changed the answer format and ran all 20 again. So the 15 new sheets are not a fully blind test for the model.
+- A text counts as right when it contains the expected text. `SICK.COM` counts as right for `SICK`, and a type code with the product name in front of it counts too. A person still has to tidy these.
 - This is one run. Another run or another computer can give slightly different answers.
 - "In the PDF" means the text is there. It can still be the wrong number from the right page. That is why a person reviews it.
 
