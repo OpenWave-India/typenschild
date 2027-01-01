@@ -47,6 +47,7 @@ const words = {
   hidden: ['characters were hidden in this PDF and were ignored.', 'Zeichen waren in diesem PDF versteckt und wurden ignoriert.'],
   orders: ['This PDF contains text that looks like orders to an AI. It was not given to the model:', 'Dieses PDF enthält Text, der wie Befehle an eine KI aussieht. Er ging nicht an das Modell:'],
   cut: ['The datasheet is long, so the model only saw the first part.', 'Das Datenblatt ist lang, das Modell sah nur den ersten Teil.'],
+  cut_pages: ['Only the first 12 pages were read.', 'Nur die ersten 12 Seiten wurden gelesen.'],
   export_title: ['Make the Asset Administration Shell', 'Verwaltungsschale erstellen'],
   export_note: ['Only values you accepted or edited go in. Each one keeps its page and quote.', 'Nur übernommene oder geänderte Werte kommen hinein, jeweils mit Seite und Zitat.'],
   extra: ['Not in most datasheets', 'Steht selten im Datenblatt'],
