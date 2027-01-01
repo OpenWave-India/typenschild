@@ -45,6 +45,7 @@ def test_half_written_answer_gives_the_finished_fields():
     text = '{"type_code": [3, "AB-1"], "mounting": [4, "fl'
     assert list(entries(text)) == [("type_code", 3, "AB-1")]
     assert list(entries('{"evil": [1, "x"]}')) == []
+    assert list(entries('{"thread": [0, "not stated"]}')) == [("thread", 0, None)]
 
 
 def test_orders_in_the_pdf_never_reach_the_model(doc):
@@ -58,4 +59,5 @@ def test_orders_in_the_pdf_never_reach_the_model(doc):
 
 def test_the_often_missing_maker_is_asked_last(doc):
     assert schema()["required"][-1] == "manufacturer"
+    assert "null" not in str(schema())  # with null allowed, the model gave up on whole datasheets
     assert prompt(doc("Type | AB-1"))[0].splitlines()[-1].startswith("- manufacturer:")
