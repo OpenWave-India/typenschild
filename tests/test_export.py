@@ -32,6 +32,8 @@ def test_only_reviewed_values_go_in_and_keep_their_source(values):
     text = json.dumps(env)
     assert "SwitchingFrequency" not in text  # the sample contradicts itself there, so nobody accepted it
     assert "page 1: 10 ... 30 V DC" in text
+    plate = env["submodels"][0]["submodelElements"]
+    assert find(plate, "ArticleNumber")["qualifiers"][0]["value"] == "page 1: 990412"
 
 
 def test_names_and_meanings_come_from_the_official_template(values):

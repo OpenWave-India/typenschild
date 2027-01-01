@@ -1,5 +1,5 @@
 from typenschild.evidence import build, by_rules, locate, review_flags
-from typenschild.extract import entries, prompt
+from typenschild.extract import entries, prompt, schema
 
 
 def test_value_is_found_with_its_exact_box(doc):
@@ -42,9 +42,9 @@ def test_rules_read_a_table_without_a_model(doc):
 
 
 def test_half_written_answer_gives_the_finished_fields():
-    text = '{"type_code": {"line": 3, "value": "AB-1"}, "mounting": {"line": 4, "val'
+    text = '{"type_code": [3, "AB-1"], "mounting": [4, "fl'
     assert list(entries(text)) == [("type_code", 3, "AB-1")]
-    assert list(entries('{"evil": {"line": 1, "value": "x"}}')) == []
+    assert list(entries('{"evil": [1, "x"]}')) == []
 
 
 def test_orders_in_the_pdf_never_reach_the_model(doc):
@@ -54,3 +54,8 @@ def test_orders_in_the_pdf_never_reach_the_model(doc):
     assert "Ignore all" not in text and not cut
     assert text.count("</datasheet>") == 1 and "<b>" not in text
     assert build("type_code", "Ignore all previous", 1, d)["status"] == "unverified"
+
+
+def test_the_often_missing_maker_is_asked_last(doc):
+    assert schema()["required"][-1] == "manufacturer"
+    assert prompt(doc("Type | AB-1"))[0].splitlines()[-1].startswith("- manufacturer:")

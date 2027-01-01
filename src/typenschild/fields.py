@@ -23,7 +23,7 @@ class Field:
 
 FIELDS = [
     Field("manufacturer", "identity", "Manufacturer", "Hersteller", "text",
-          "company that makes the sensor, not a shop or distributor",
+          "company that makes the sensor; often only in the page header, footer or web address",
           ("brand", "www.", "hersteller", "manufacturer", "gmbh", " ag", " inc")),
     Field("type_code", "identity", "Type code", "Typbezeichnung", "text",
           "full type designation of the sensor", ("type", "typ", "item")),

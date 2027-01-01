@@ -80,34 +80,35 @@ def evidence(item: dict, source: dict) -> list[dict]:
     ]
 
 
-def nameplate(items: dict, extra: dict) -> dict:
+def named(parent: dict, name: str, field_id: str, items: dict, source: dict) -> list[dict]:
+    """A template element filled from a reviewed value, with its evidence. Empty if there is no value."""
+    if field_id not in items:
+        return []
+    return [fill(child(parent, name), text(items, field_id)) | {"qualifiers": evidence(items[field_id], source)}]
+
+
+def nameplate(items: dict, source: dict, extra: dict) -> dict:
     t = template("DigitalNameplate")
     elements = []
-
-    def put(name, value):
-        if value:
-            elements.append(fill(child(t, name), value))
-
-    put("ProductTypeId", extra.get("product_uri"))
-    put("ManufacturerName", text(items, "manufacturer"))
+    if extra.get("product_uri"):
+        elements.append(fill(child(t, "ProductTypeId"), extra["product_uri"]))
+    elements += named(t, "ManufacturerName", "manufacturer", items, source)
     address = child(t, "AddressInformation")
     lines = {"PostalCode": extra.get("postal_code"), "CityName": extra.get("city"),
              "CountryCode": extra.get("country")}
     if any(lines.values()):
         elements.append(fill(address, [fill(child(address, k), v) for k, v in lines.items() if v]))
-    put("ModelNameOfProduct", text(items, "type_code"))
-    put("ArticleNumber", text(items, "article_number"))
+    elements += named(t, "ModelNameOfProduct", "type_code", items, source)
+    elements += named(t, "ArticleNumber", "article_number", items, source)
     return submodel(t, elements)
 
 
 def technical_data(items: dict, source: dict) -> dict:
     t = template("TechnicalData")
     general = child(t, "GeneralInformation")
-    article = text(items, "article_number")
-    known = {"ManufacturerName": text(items, "manufacturer"),
-             "ManufacturerProductDesignation": text(items, "type_code"),
-             "ManufacturerArticleNumber": article, "ManufacturerOrderCode": article}
-    elements = [fill(general, [fill(child(general, k), v) for k, v in known.items() if v])]
+    known = {"ManufacturerName": "manufacturer", "ManufacturerProductDesignation": "type_code",
+             "ManufacturerArticleNumber": "article_number", "ManufacturerOrderCode": "article_number"}
+    elements = [fill(general, [e for k, v in known.items() for e in named(general, k, v, items, source)])]
     sections = []
     for group, title in SECTIONS.items():
         rows = [technical(item, source) for item in items.values() if BY_ID[item["id"]].group == group]
@@ -174,7 +175,7 @@ def build(values: list[dict], source: dict, extra: dict) -> dict:
              if v["id"] in BY_ID and v.get("review") in ("accepted", "edited") and v["value"] is not None}
     if not items:
         raise ExportError("nothing_accepted")
-    submodels = [nameplate(items, extra), technical_data(items, source)]
+    submodels = [nameplate(items, source, extra), technical_data(items, source)]
     name = "_".join(filter(None, [text(items, "manufacturer"), text(items, "type_code")])) or "sensor"
     asset = extra.get("product_uri") or f"urn:uuid:{uuid.uuid5(uuid.NAMESPACE_URL, name)}"
     shell = {

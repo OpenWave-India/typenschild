@@ -78,7 +78,9 @@ def build(field_id: str, raw: str | None, line_id: int | None, doc: dict) -> dic
         out["value"] = parse(field, longer)
     if out["value"] is None:
         return out | {"status": "check", "reason": "unreadable"}
-    if not has_label(field, line) and field.id not in ("manufacturer", "type_code"):
+    above = [x for x in lines if x["id"] == line["id"] - 1 and x["page"] == line["page"]]
+    header = field.kind == "text" and above and has_label(field, above[0])  # a table with its names on top
+    if not has_label(field, line) and not header and field.id not in ("manufacturer", "type_code"):
         return out | {"status": "check", "reason": "no_label"}
     return out | {"status": "found"}
 
