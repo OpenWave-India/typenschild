@@ -200,8 +200,8 @@ tr[aria-selected=true] th button { text-decoration-color: var(--fire); text-deco
   .centre { order: 2; }
   .review > .panel { max-height: none; }
   .row { align-items: flex-start; }
-  .row-main { grid-template-columns: 1fr auto; }
-  .row-main .row-name { grid-column: 1; } .row-main .row-value { grid-column: 1; grid-row: 2; } .row-main .mark { grid-row: 1; grid-column: 2; } .row-main .row-why { grid-column: 1 / -1; }
+  .row-main { grid-template-columns: minmax(0, 1fr); }
+  .row-why { grid-column: 1; }
   .row-do { padding-top: .5rem; }
   .editor-line { flex-wrap: wrap; } .editor-line .field { flex: 1 1 6rem; }
   .paper { height: 75dvh; order: -1; }
