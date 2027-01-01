@@ -17,7 +17,7 @@
    "right": 255,
    "all": 286
   },
-  "seconds": 0.8,
+  "seconds": 0.9,
   "fields": {
    "manufacturer": {
     "right": 4,
@@ -562,6 +562,396 @@
     "expected": "E2E-X4C112-M1",
     "got": "Quasi-flush",
     "status": "found"
+   }
+  ]
+ },
+ {
+  "engine": "qwen3:4b",
+  "sheets": 20,
+  "total": {
+   "right": 288,
+   "wrong": 7,
+   "missed": 15,
+   "invented": 8,
+   "absent": 30
+  },
+  "unseen": {
+   "right": 209,
+   "stated": 226
+  },
+  "marked": {
+   "right": 276,
+   "all": 282
+  },
+  "seconds": 57.9,
+  "fields": {
+   "manufacturer": {
+    "right": 12,
+    "wrong": 0,
+    "missed": 8,
+    "invented": 0,
+    "absent": 0
+   },
+   "type_code": {
+    "right": 17,
+    "wrong": 3,
+    "missed": 0,
+    "invented": 0,
+    "absent": 0
+   },
+   "article_number": {
+    "right": 10,
+    "wrong": 0,
+    "missed": 0,
+    "invented": 7,
+    "absent": 0
+   },
+   "sensing_distance": {
+    "right": 16,
+    "wrong": 0,
+    "missed": 4,
+    "invented": 0,
+    "absent": 0
+   },
+   "mounting": {
+    "right": 20,
+    "wrong": 0,
+    "missed": 0,
+    "invented": 0,
+    "absent": 0
+   },
+   "switching_frequency": {
+    "right": 18,
+    "wrong": 0,
+    "missed": 0,
+    "invented": 0,
+    "absent": 2
+   },
+   "supply_voltage": {
+    "right": 17,
+    "wrong": 0,
+    "missed": 0,
+    "invented": 0,
+    "absent": 2
+   },
+   "output_type": {
+    "right": 19,
+    "wrong": 0,
+    "missed": 0,
+    "invented": 0,
+    "absent": 1
+   },
+   "switching_function": {
+    "right": 20,
+    "wrong": 0,
+    "missed": 0,
+    "invented": 0,
+    "absent": 0
+   },
+   "load_current": {
+    "right": 15,
+    "wrong": 0,
+    "missed": 0,
+    "invented": 0,
+    "absent": 5
+   },
+   "no_load_current": {
+    "right": 12,
+    "wrong": 0,
+    "missed": 0,
+    "invented": 1,
+    "absent": 7
+   },
+   "voltage_drop": {
+    "right": 13,
+    "wrong": 1,
+    "missed": 0,
+    "invented": 0,
+    "absent": 6
+   },
+   "thread": {
+    "right": 11,
+    "wrong": 1,
+    "missed": 0,
+    "invented": 0,
+    "absent": 0
+   },
+   "housing_length": {
+    "right": 12,
+    "wrong": 0,
+    "missed": 3,
+    "invented": 0,
+    "absent": 5
+   },
+   "housing_material": {
+    "right": 20,
+    "wrong": 0,
+    "missed": 0,
+    "invented": 0,
+    "absent": 0
+   },
+   "connection": {
+    "right": 18,
+    "wrong": 2,
+    "missed": 0,
+    "invented": 0,
+    "absent": 0
+   },
+   "ambient_temperature": {
+    "right": 18,
+    "wrong": 0,
+    "missed": 0,
+    "invented": 0,
+    "absent": 2
+   },
+   "protection": {
+    "right": 20,
+    "wrong": 0,
+    "missed": 0,
+    "invented": 0,
+    "absent": 0
+   }
+  },
+  "misses": [
+   {
+    "sheet": "turck_1634804_en",
+    "field": "sensing_distance",
+    "outcome": "missed",
+    "expected": 4,
+    "got": null,
+    "status": "missing"
+   },
+   {
+    "sheet": "turck_4607001_en",
+    "field": "sensing_distance",
+    "outcome": "missed",
+    "expected": 4,
+    "got": null,
+    "status": "missing"
+   },
+   {
+    "sheet": "turck_4607001_en",
+    "field": "housing_length",
+    "outcome": "missed",
+    "expected": 52,
+    "got": null,
+    "status": "missing"
+   },
+   {
+    "sheet": "sick_1042973_en",
+    "field": "manufacturer",
+    "outcome": "missed",
+    "expected": "SICK",
+    "got": null,
+    "status": "missing"
+   },
+   {
+    "sheet": "sick_1109634_en",
+    "field": "manufacturer",
+    "outcome": "missed",
+    "expected": "SICK",
+    "got": null,
+    "status": "missing"
+   },
+   {
+    "sheet": "sick_1109634_en",
+    "field": "no_load_current",
+    "outcome": "invented",
+    "expected": null,
+    "got": 0.8,
+    "status": "check"
+   },
+   {
+    "sheet": "sick_1109634_en",
+    "field": "voltage_drop",
+    "outcome": "wrong",
+    "expected": 4.5,
+    "got": 4.0,
+    "status": "found"
+   },
+   {
+    "sheet": "sick_1042179_en",
+    "field": "manufacturer",
+    "outcome": "missed",
+    "expected": "SICK",
+    "got": null,
+    "status": "missing"
+   },
+   {
+    "sheet": "sick_1042179_en",
+    "field": "type_code",
+    "outcome": "wrong",
+    "expected": "IM12-04NPS-ZQD",
+    "got": "INDUCTIVE PROXIMITY SENSORS",
+    "status": "found"
+   },
+   {
+    "sheet": "pf_800735_en",
+    "field": "manufacturer",
+    "outcome": "missed",
+    "expected": "Pepperl+Fuchs",
+    "got": null,
+    "status": "missing"
+   },
+   {
+    "sheet": "pf_800735_en",
+    "field": "article_number",
+    "outcome": "invented",
+    "expected": null,
+    "got": "NBB4-12GM50-E2-V1",
+    "status": "check"
+   },
+   {
+    "sheet": "pf_240154_en",
+    "field": "manufacturer",
+    "outcome": "missed",
+    "expected": "Pepperl+Fuchs",
+    "got": null,
+    "status": "missing"
+   },
+   {
+    "sheet": "pf_240154_en",
+    "field": "article_number",
+    "outcome": "invented",
+    "expected": null,
+    "got": "NBB4-12GM50-E2-V1-M",
+    "status": "check"
+   },
+   {
+    "sheet": "pf_127789_en",
+    "field": "article_number",
+    "outcome": "invented",
+    "expected": null,
+    "got": "NBB4-12GM50-E2-V1-3D",
+    "status": "check"
+   },
+   {
+    "sheet": "pf_084489_de",
+    "field": "type_code",
+    "outcome": "wrong",
+    "expected": "NJ8-18GK50-E2",
+    "got": "Induktiver Sensor",
+    "status": "found"
+   },
+   {
+    "sheet": "pf_084489_de",
+    "field": "article_number",
+    "outcome": "invented",
+    "expected": null,
+    "got": "NJ8-18GK50-E2",
+    "status": "check"
+   },
+   {
+    "sheet": "pf_291619_de",
+    "field": "article_number",
+    "outcome": "invented",
+    "expected": null,
+    "got": "NXB8-18GM50-E2-V1",
+    "status": "check"
+   },
+   {
+    "sheet": "pf_291619_de",
+    "field": "sensing_distance",
+    "outcome": "missed",
+    "expected": 8,
+    "got": null,
+    "status": "missing"
+   },
+   {
+    "sheet": "pf_291619_de",
+    "field": "connection",
+    "outcome": "wrong",
+    "expected": "Gerätestecker",
+    "got": "Anschluss",
+    "status": "found"
+   },
+   {
+    "sheet": "balluff_bes0068_en",
+    "field": "manufacturer",
+    "outcome": "missed",
+    "expected": "Balluff",
+    "got": null,
+    "status": "missing"
+   },
+   {
+    "sheet": "balluff_bes0068-2012_en",
+    "field": "housing_length",
+    "outcome": "missed",
+    "expected": 65,
+    "got": null,
+    "status": "missing"
+   },
+   {
+    "sheet": "contrinex_as623m12_en",
+    "field": "housing_length",
+    "outcome": "missed",
+    "expected": 60,
+    "got": null,
+    "status": "missing"
+   },
+   {
+    "sheet": "contrinex_ad623m8_en",
+    "field": "manufacturer",
+    "outcome": "missed",
+    "expected": "Contrinex",
+    "got": null,
+    "status": "missing"
+   },
+   {
+    "sheet": "contrinex_ad623m8_en",
+    "field": "type_code",
+    "outcome": "wrong",
+    "expected": "DW-AD-623-M8",
+    "got": "Contrinex inductive proximity sensor, tubular, 8mm diameter x",
+    "status": "found"
+   },
+   {
+    "sheet": "festo_553545_de",
+    "field": "manufacturer",
+    "outcome": "missed",
+    "expected": "Festo",
+    "got": null,
+    "status": "missing"
+   },
+   {
+    "sheet": "festo_553545_de",
+    "field": "sensing_distance",
+    "outcome": "missed",
+    "expected": 5,
+    "got": null,
+    "status": "missing"
+   },
+   {
+    "sheet": "festo_553545_de",
+    "field": "thread",
+    "outcome": "wrong",
+    "expected": "M18",
+    "got": "M12x1",
+    "status": "check"
+   },
+   {
+    "sheet": "omron_e2e-x4b3dl12_en",
+    "field": "article_number",
+    "outcome": "invented",
+    "expected": null,
+    "got": "E2E-X4B3DL12-M1",
+    "status": "check"
+   },
+   {
+    "sheet": "omron_e2e-x4b3dl12_en",
+    "field": "connection",
+    "outcome": "wrong",
+    "expected": "M12",
+    "got": "connector",
+    "status": "found"
+   },
+   {
+    "sheet": "omron_e2e-x4c112_en",
+    "field": "article_number",
+    "outcome": "invented",
+    "expected": null,
+    "got": "E2E-X4C112-M1",
+    "status": "check"
    }
   ]
  }

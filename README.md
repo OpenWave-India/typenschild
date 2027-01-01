@@ -49,14 +49,19 @@ Measured on 20 public datasheets from 7 makers, in English and German.
 
 | Reader | Right, all sheets | New sheets | Wrong | Missed | Invented | "In the PDF" values that are right |
 | --- | --- | --- | --- | --- | --- | --- |
+| `qwen3:4b`, local model | **92.9%** (288 of 310) | 92.5% | 7 | 15 | 8 | 97.9% |
 | Simple rules (no AI) | 83.2% (258 of 310) | 82.3% | 31 | 21 | 0 | 89.2% |
 
-The run with the local model is not finished yet. Its row will be added here.
+None of the 8 invented values had the mark "In the PDF". All were marked "Check this": mostly a type code in place of a missing article number. The model is weakest at the maker's name, which is often only a logo.
+
+One datasheet takes about 58 seconds with the model on a laptop with a GTX 1650 (4 GB) and 16 GB of memory, and about 1 second with the rules.
 
 Please read these numbers with care:
 
 - One person wrote the expected values. **Nobody has checked them a second time yet.**
 - 5 of the 20 sheets were used while building. The column "New sheets" counts only the other 15.
+- The first full run of the model gave only 51.6%, because it gave up on 11 sheets and answered "nothing" for every value. We then changed the answer format and ran all 20 again. So the 15 new sheets are not a fully blind test for the model.
+- This is one run. Another run or another computer can give slightly different answers.
 - "In the PDF" means the text is there. It can still be the wrong number from the right page. That is why a person reviews it.
 
 Run it yourself with `uv run python -m typenschild.bench rules qwen3:4b`. It downloads the PDFs from the makers and distributors, because we do not copy them into this repository. All mistakes are listed in [benchmark/results.json](benchmark/results.json).
