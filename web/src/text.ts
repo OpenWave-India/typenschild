@@ -54,6 +54,7 @@ const words = {
   postal_code: ['Postal code', 'Postleitzahl'],
   city: ['City', 'Ort'],
   country: ['Country code (DE)', 'Ländercode (DE)'],
+  country_invalid: ['Use two letters, such as DE.', 'Bitte zwei Buchstaben eingeben, z. B. DE.'],
   product_uri: ['Product web address (optional)', 'Webadresse des Produkts (optional)'],
   build: ['Build and check', 'Erstellen und prüfen'],
   building: ['Building', 'Wird erstellt'],

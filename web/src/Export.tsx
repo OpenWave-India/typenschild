@@ -15,6 +15,8 @@ function download(name: string, data: BlobPart, type: string) {
 export default function Export({ lang, sheet, values }: { lang: Lang; sheet: Sheet; values: Value[] }) {
   const [extra, setExtra] = useState<Record<string, string>>({}), [busy, setBusy] = useState(false)
   const [result, setResult] = useState<ExportResult | null>(null), [problem, setProblem] = useState('')
+  const country = extra.country ?? ''
+  const countryInvalid = country !== '' && !/^[A-Z]{2}$/.test(country)
   const ready = values.filter((v) => v.review === 'accepted' || v.review === 'edited').length
   const name = String(values.find((v) => v.id === 'type_code')?.value ?? 'sensor').replace(/[^\w.-]+/g, '_')
 
@@ -40,6 +42,9 @@ export default function Export({ lang, sheet, values }: { lang: Lang; sheet: She
             {EXTRA.map((k) => (
               <label key={k} className={k}>{say(lang, k)}
                 <input className="field" value={extra[k] ?? ''} type={k === 'product_uri' ? 'url' : 'text'} maxLength={k === 'country' ? 2 : 200}
+                  pattern={k === 'country' ? '[A-Za-z]{2}' : undefined}
+                  aria-invalid={k === 'country' && countryInvalid ? true : undefined}
+                  title={k === 'country' && countryInvalid ? say(lang, 'country_invalid') : undefined}
                   onChange={(e) => setExtra({ ...extra, [k]: k === 'country' ? e.target.value.toUpperCase() : e.target.value })} />
               </label>
             ))}
