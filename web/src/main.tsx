@@ -102,6 +102,7 @@ function App() {
               {sheet && sheet.hidden_chars > 0 && <p className="notice">{sheet.hidden_chars} {say(lang, 'hidden')}</p>}
               {sheet && sheet.orders.length > 0 && <div className="alert">{say(lang, 'orders')}{sheet.orders.slice(0, 3).map((o) => <q key={o}>{o}</q>)}</div>}
               {cut && <p className="notice">{say(lang, 'cut')}</p>}
+              {sheet && sheet.total_pages > 12 && <p className="notice">{say(lang, 'cut_pages')}</p>}
             </div>
 
             <div className="centre">
