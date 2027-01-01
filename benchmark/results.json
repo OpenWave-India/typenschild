@@ -1,0 +1,568 @@
+[
+ {
+  "engine": "rules",
+  "sheets": 20,
+  "total": {
+   "right": 258,
+   "wrong": 31,
+   "missed": 21,
+   "invented": 0,
+   "absent": 38
+  },
+  "unseen": {
+   "right": 186,
+   "stated": 226
+  },
+  "marked": {
+   "right": 255,
+   "all": 286
+  },
+  "seconds": 0.8,
+  "fields": {
+   "manufacturer": {
+    "right": 4,
+    "wrong": 13,
+    "missed": 3,
+    "invented": 0,
+    "absent": 0
+   },
+   "type_code": {
+    "right": 3,
+    "wrong": 15,
+    "missed": 2,
+    "invented": 0,
+    "absent": 0
+   },
+   "article_number": {
+    "right": 3,
+    "wrong": 0,
+    "missed": 7,
+    "invented": 0,
+    "absent": 7
+   },
+   "sensing_distance": {
+    "right": 20,
+    "wrong": 0,
+    "missed": 0,
+    "invented": 0,
+    "absent": 0
+   },
+   "mounting": {
+    "right": 20,
+    "wrong": 0,
+    "missed": 0,
+    "invented": 0,
+    "absent": 0
+   },
+   "switching_frequency": {
+    "right": 18,
+    "wrong": 0,
+    "missed": 0,
+    "invented": 0,
+    "absent": 2
+   },
+   "supply_voltage": {
+    "right": 17,
+    "wrong": 0,
+    "missed": 0,
+    "invented": 0,
+    "absent": 2
+   },
+   "output_type": {
+    "right": 18,
+    "wrong": 0,
+    "missed": 1,
+    "invented": 0,
+    "absent": 1
+   },
+   "switching_function": {
+    "right": 18,
+    "wrong": 0,
+    "missed": 2,
+    "invented": 0,
+    "absent": 0
+   },
+   "load_current": {
+    "right": 15,
+    "wrong": 0,
+    "missed": 0,
+    "invented": 0,
+    "absent": 5
+   },
+   "no_load_current": {
+    "right": 12,
+    "wrong": 0,
+    "missed": 0,
+    "invented": 0,
+    "absent": 8
+   },
+   "voltage_drop": {
+    "right": 13,
+    "wrong": 1,
+    "missed": 0,
+    "invented": 0,
+    "absent": 6
+   },
+   "thread": {
+    "right": 10,
+    "wrong": 1,
+    "missed": 1,
+    "invented": 0,
+    "absent": 0
+   },
+   "housing_length": {
+    "right": 13,
+    "wrong": 0,
+    "missed": 2,
+    "invented": 0,
+    "absent": 5
+   },
+   "housing_material": {
+    "right": 17,
+    "wrong": 0,
+    "missed": 3,
+    "invented": 0,
+    "absent": 0
+   },
+   "connection": {
+    "right": 19,
+    "wrong": 1,
+    "missed": 0,
+    "invented": 0,
+    "absent": 0
+   },
+   "ambient_temperature": {
+    "right": 18,
+    "wrong": 0,
+    "missed": 0,
+    "invented": 0,
+    "absent": 2
+   },
+   "protection": {
+    "right": 20,
+    "wrong": 0,
+    "missed": 0,
+    "invented": 0,
+    "absent": 0
+   }
+  },
+  "misses": [
+   {
+    "sheet": "turck_1634804_en",
+    "field": "manufacturer",
+    "outcome": "wrong",
+    "expected": "Turck",
+    "got": "1 3",
+    "status": "found"
+   },
+   {
+    "sheet": "turck_1634804_en",
+    "field": "article_number",
+    "outcome": "missed",
+    "expected": "1634804",
+    "got": null,
+    "status": "missing"
+   },
+   {
+    "sheet": "turck_100000637_en",
+    "field": "manufacturer",
+    "outcome": "wrong",
+    "expected": "Turck",
+    "got": "1 3",
+    "status": "found"
+   },
+   {
+    "sheet": "turck_100000637_en",
+    "field": "article_number",
+    "outcome": "missed",
+    "expected": "100000637",
+    "got": null,
+    "status": "missing"
+   },
+   {
+    "sheet": "turck_4607001_en",
+    "field": "manufacturer",
+    "outcome": "wrong",
+    "expected": "Turck",
+    "got": "reased Switching Distance",
+    "status": "found"
+   },
+   {
+    "sheet": "turck_4607001_en",
+    "field": "article_number",
+    "outcome": "missed",
+    "expected": "4607001",
+    "got": null,
+    "status": "missing"
+   },
+   {
+    "sheet": "sick_1060546_en",
+    "field": "type_code",
+    "outcome": "wrong",
+    "expected": "IME12-04BPPZC0K",
+    "got": "Flush",
+    "status": "found"
+   },
+   {
+    "sheet": "sick_1060546_en",
+    "field": "article_number",
+    "outcome": "missed",
+    "expected": "1060546",
+    "got": null,
+    "status": "missing"
+   },
+   {
+    "sheet": "sick_1042973_en",
+    "field": "type_code",
+    "outcome": "wrong",
+    "expected": "IME12-04BPSZT0K",
+    "got": "Flush",
+    "status": "found"
+   },
+   {
+    "sheet": "sick_1042973_en",
+    "field": "article_number",
+    "outcome": "missed",
+    "expected": "1042973",
+    "got": null,
+    "status": "missing"
+   },
+   {
+    "sheet": "sick_1109634_en",
+    "field": "type_code",
+    "outcome": "wrong",
+    "expected": "IME12-04BDOZY2K",
+    "got": "Flush",
+    "status": "found"
+   },
+   {
+    "sheet": "sick_1109634_en",
+    "field": "article_number",
+    "outcome": "missed",
+    "expected": "1109634",
+    "got": null,
+    "status": "missing"
+   },
+   {
+    "sheet": "sick_1109634_en",
+    "field": "voltage_drop",
+    "outcome": "wrong",
+    "expected": 4.5,
+    "got": 4.0,
+    "status": "found"
+   },
+   {
+    "sheet": "sick_1042179_en",
+    "field": "type_code",
+    "outcome": "wrong",
+    "expected": "IM12-04NPS-ZQD",
+    "got": "Non-flush",
+    "status": "found"
+   },
+   {
+    "sheet": "sick_1042179_en",
+    "field": "article_number",
+    "outcome": "missed",
+    "expected": "1042179",
+    "got": null,
+    "status": "missing"
+   },
+   {
+    "sheet": "pf_800735_en",
+    "field": "manufacturer",
+    "outcome": "wrong",
+    "expected": "Pepperl+Fuchs",
+    "got": "pepperl-fuchs.com Group",
+    "status": "found"
+   },
+   {
+    "sheet": "pf_800735_en",
+    "field": "type_code",
+    "outcome": "wrong",
+    "expected": "NBB4-12GM50-E2-V1",
+    "got": "PNP",
+    "status": "found"
+   },
+   {
+    "sheet": "pf_800735_en",
+    "field": "housing_material",
+    "outcome": "missed",
+    "expected": "brass",
+    "got": null,
+    "status": "missing"
+   },
+   {
+    "sheet": "pf_240154_en",
+    "field": "manufacturer",
+    "outcome": "wrong",
+    "expected": "Pepperl+Fuchs",
+    "got": "reased noise immunity 100 V/m",
+    "status": "found"
+   },
+   {
+    "sheet": "pf_240154_en",
+    "field": "type_code",
+    "outcome": "wrong",
+    "expected": "NBB4-12GM50-E2-V1-M",
+    "got": "PNP",
+    "status": "found"
+   },
+   {
+    "sheet": "pf_240154_en",
+    "field": "housing_length",
+    "outcome": "missed",
+    "expected": 66,
+    "got": null,
+    "status": "missing"
+   },
+   {
+    "sheet": "pf_240154_en",
+    "field": "housing_material",
+    "outcome": "missed",
+    "expected": "brass",
+    "got": null,
+    "status": "missing"
+   },
+   {
+    "sheet": "pf_127789_en",
+    "field": "manufacturer",
+    "outcome": "wrong",
+    "expected": "Pepperl+Fuchs",
+    "got": "Use in the hazardous area",
+    "status": "found"
+   },
+   {
+    "sheet": "pf_127789_en",
+    "field": "type_code",
+    "outcome": "wrong",
+    "expected": "NBB4-12GM50-E2-V1-3D",
+    "got": ". 0.1 µA at 25 °C",
+    "status": "found"
+   },
+   {
+    "sheet": "pf_127789_en",
+    "field": "output_type",
+    "outcome": "missed",
+    "expected": "PNP",
+    "got": null,
+    "status": "missing"
+   },
+   {
+    "sheet": "pf_127789_en",
+    "field": "switching_function",
+    "outcome": "missed",
+    "expected": "NO",
+    "got": null,
+    "status": "missing"
+   },
+   {
+    "sheet": "pf_127789_en",
+    "field": "housing_material",
+    "outcome": "missed",
+    "expected": "brass",
+    "got": null,
+    "status": "missing"
+   },
+   {
+    "sheet": "pf_084489_de",
+    "field": "manufacturer",
+    "outcome": "wrong",
+    "expected": "Pepperl+Fuchs",
+    "got": "fa-info@us.pepperl-fuchs.com USA: +1 330 486 0001",
+    "status": "found"
+   },
+   {
+    "sheet": "pf_084489_de",
+    "field": "type_code",
+    "outcome": "wrong",
+    "expected": "NJ8-18GK50-E2",
+    "got": "PNP",
+    "status": "found"
+   },
+   {
+    "sheet": "pf_291619_de",
+    "field": "manufacturer",
+    "outcome": "wrong",
+    "expected": "Pepperl+Fuchs",
+    "got": "fa-info@us.pepperl-fuchs.com USA: +1 330 486 0001",
+    "status": "found"
+   },
+   {
+    "sheet": "pf_291619_de",
+    "field": "type_code",
+    "outcome": "wrong",
+    "expected": "NXB8-18GM50-E2-V1",
+    "got": "PNP",
+    "status": "found"
+   },
+   {
+    "sheet": "balluff_bes0068_en",
+    "field": "manufacturer",
+    "outcome": "wrong",
+    "expected": "Balluff",
+    "got": "eCl@ss 9.1: 27-27-01-01",
+    "status": "found"
+   },
+   {
+    "sheet": "balluff_bes0068_en",
+    "field": "type_code",
+    "outcome": "missed",
+    "expected": "BES M12MI-PSC40B-S04G",
+    "got": null,
+    "status": "missing"
+   },
+   {
+    "sheet": "balluff_bes0068_en",
+    "field": "thread",
+    "outcome": "wrong",
+    "expected": "M12x1",
+    "got": "Ø12",
+    "status": "found"
+   },
+   {
+    "sheet": "balluff_bes0068_en",
+    "field": "connection",
+    "outcome": "wrong",
+    "expected": "M12x1",
+    "got": "Ready delay tv max.",
+    "status": "found"
+   },
+   {
+    "sheet": "balluff_bes0068-2012_en",
+    "field": "manufacturer",
+    "outcome": "wrong",
+    "expected": "Balluff",
+    "got": "Yes",
+    "status": "found"
+   },
+   {
+    "sheet": "balluff_bes0068-2012_en",
+    "field": "type_code",
+    "outcome": "wrong",
+    "expected": "BES M12MI-PSC40B-S04G",
+    "got": "Connector",
+    "status": "found"
+   },
+   {
+    "sheet": "balluff_bes0068-2012_en",
+    "field": "switching_function",
+    "outcome": "missed",
+    "expected": "NO",
+    "got": null,
+    "status": "missing"
+   },
+   {
+    "sheet": "balluff_bes0068-2012_en",
+    "field": "thread",
+    "outcome": "missed",
+    "expected": "M12",
+    "got": null,
+    "status": "missing"
+   },
+   {
+    "sheet": "balluff_bes0068-2012_en",
+    "field": "housing_length",
+    "outcome": "missed",
+    "expected": 65,
+    "got": null,
+    "status": "missing"
+   },
+   {
+    "sheet": "contrinex_as623m12_en",
+    "field": "manufacturer",
+    "outcome": "wrong",
+    "expected": "Contrinex",
+    "got": "automationdirect.com/pn/DW-AS-623-M12",
+    "status": "found"
+   },
+   {
+    "sheet": "contrinex_as623m12_en",
+    "field": "type_code",
+    "outcome": "wrong",
+    "expected": "DW-AS-623-M12",
+    "got": "Proximity sensor",
+    "status": "found"
+   },
+   {
+    "sheet": "contrinex_ad623m8_en",
+    "field": "manufacturer",
+    "outcome": "wrong",
+    "expected": "Contrinex",
+    "got": "automationdirect.com/pn/DW-AD-623-M8",
+    "status": "found"
+   },
+   {
+    "sheet": "contrinex_ad623m8_en",
+    "field": "type_code",
+    "outcome": "wrong",
+    "expected": "DW-AD-623-M8",
+    "got": "Proximity sensor",
+    "status": "found"
+   },
+   {
+    "sheet": "contrinex_as623m18_en",
+    "field": "manufacturer",
+    "outcome": "wrong",
+    "expected": "Contrinex",
+    "got": "automationdirect.com/pn/DW-AS-623-M18-002",
+    "status": "found"
+   },
+   {
+    "sheet": "contrinex_as623m18_en",
+    "field": "type_code",
+    "outcome": "wrong",
+    "expected": "DW-AS-623-M18-002",
+    "got": "Proximity sensor",
+    "status": "found"
+   },
+   {
+    "sheet": "festo_553545_de",
+    "field": "manufacturer",
+    "outcome": "missed",
+    "expected": "Festo",
+    "got": null,
+    "status": "missing"
+   },
+   {
+    "sheet": "festo_553545_de",
+    "field": "type_code",
+    "outcome": "missed",
+    "expected": "SIEF-M18B-PS-S-L",
+    "got": null,
+    "status": "missing"
+   },
+   {
+    "sheet": "omron_e2e-x4b3dl12_en",
+    "field": "manufacturer",
+    "outcome": "missed",
+    "expected": "Omron",
+    "got": null,
+    "status": "missing"
+   },
+   {
+    "sheet": "omron_e2e-x4b3dl12_en",
+    "field": "type_code",
+    "outcome": "wrong",
+    "expected": "E2E-X4B3DL12-M1",
+    "got": "Quasi-flush",
+    "status": "found"
+   },
+   {
+    "sheet": "omron_e2e-x4c112_en",
+    "field": "manufacturer",
+    "outcome": "missed",
+    "expected": "Omron",
+    "got": null,
+    "status": "missing"
+   },
+   {
+    "sheet": "omron_e2e-x4c112_en",
+    "field": "type_code",
+    "outcome": "wrong",
+    "expected": "E2E-X4C112-M1",
+    "got": "Quasi-flush",
+    "status": "found"
+   }
+  ]
+ }
+]
