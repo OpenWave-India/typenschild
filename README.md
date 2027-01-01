@@ -47,7 +47,11 @@ Without a model, the app reads PDFs with simple rules. Other models: pick one in
 
 Measured on 20 public datasheets from 7 makers, in English and German.
 
-@@TABLE@@
+| Reader | Right, all sheets | New sheets | Wrong | Missed | Invented | "In the PDF" values that are right |
+| --- | --- | --- | --- | --- | --- | --- |
+| Simple rules (no AI) | 83.2% (258 of 310) | 82.3% | 31 | 21 | 0 | 89.2% |
+
+The run with the local model is not finished yet. Its row will be added here.
 
 Please read these numbers with care:
 
