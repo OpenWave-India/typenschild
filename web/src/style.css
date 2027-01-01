@@ -181,6 +181,8 @@ tr[aria-selected=true] th button { text-decoration-color: var(--fire); text-deco
 @media (prefers-reduced-motion: reduce) { *, ::before, ::after { animation: none !important; transition: none !important; } .scan { background-size: 100% 100%; } }
 
 @media (max-width: 1250px) {
+  .row-main { grid-template-columns: minmax(0, 1fr); }
+  .row-why { grid-column: 1; }
   .centre { flex-direction: column; justify-content: flex-start; padding-top: 1rem; }
   .ring { width: 21rem; margin: 1rem 0; }
   .live { width: 100%; flex: none; max-height: none; }
@@ -200,8 +202,6 @@ tr[aria-selected=true] th button { text-decoration-color: var(--fire); text-deco
   .centre { order: 2; }
   .review > .panel { max-height: none; }
   .row { align-items: flex-start; }
-  .row-main { grid-template-columns: minmax(0, 1fr); }
-  .row-why { grid-column: 1; }
   .row-do { padding-top: .5rem; }
   .editor-line { flex-wrap: wrap; } .editor-line .field { flex: 1 1 6rem; }
   .paper { height: 75dvh; order: -1; }
