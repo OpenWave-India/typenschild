@@ -1,0 +1,36 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "typenschild"
+version = "0.1.0"
+description = "Turn sensor datasheets (PDF) into Asset Administration Shells with a local model, and show where every value came from."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "AdityaWagh06" }]
+dependencies = [
+    "aas-test-engines>=1.0.3",
+    "basyx-python-sdk>=2.2",
+    "fastapi>=0.115",
+    "httpx>=0.27",
+    "pdfplumber>=0.11",
+    "uvicorn>=0.30",
+]
+
+[project.scripts]
+typenschild = "typenschild.server:main"
+
+[dependency-groups]
+dev = ["pytest>=8", "reportlab>=4", "ruff>=0.5"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/typenschild"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 110
